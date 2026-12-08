@@ -4541,7 +4541,7 @@ def load_accounts():
 
 async def main():
     global TEAM_BOTS, USER_GAME_UID, CLAN_ID, AUTO_JOIN_CLAN, GEN_NAME_PREFIX
-    print_colored('JXE BR RANK GLORY BOT')
+    print_colored('GMC GLORY BD BOT')
     loop = asyncio.get_running_loop()
 
     async def _ask(prompt: str) -> str:
@@ -4571,7 +4571,7 @@ async def main():
     _accs = load_accounts()
     if len(_accs) < TEAM_BOTS:
         _need = TEAM_BOTS - len(_accs)
-        _pfx = await _ask('Bot naam prefix (khali = JXE_): ')
+        _pfx = await _ask('Bot naam prefix (khali = GMC_): ')
         if _pfx:
             GEN_NAME_PREFIX = _pfx if _pfx.endswith('_') else _pfx + '_'
         print_info(f'[GEN] accounts {len(_accs)}/{TEAM_BOTS} - {_need} naye {GEN_NAME_PREFIX}xxxx accounts ban rahe...')

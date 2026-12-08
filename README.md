@@ -1,1 +1,1 @@
-# JXE-GLORY-V2
+# GMC-GLORY-BD
